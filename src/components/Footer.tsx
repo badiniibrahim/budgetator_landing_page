@@ -19,12 +19,22 @@ export const Footer = () => {
             <h4 className="text-sm font-semibold text-text-primary mb-4">Liens</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#" className="text-text-secondary hover:text-text-primary text-sm transition-colors">
+                <a 
+                  href="https://sites.google.com/view/budgetator/terms-conditions?authuser=2" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-text-secondary hover:text-text-primary text-sm transition-colors"
+                >
                   {t('footer.legal')}
                 </a>
               </li>
               <li>
-                <a href="#" className="text-text-secondary hover:text-text-primary text-sm transition-colors">
+                <a 
+                  href="https://sites.google.com/view/budgetator/privacy-policy?authuser=2" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-text-secondary hover:text-text-primary text-sm transition-colors"
+                >
                   {t('footer.privacy')}
                 </a>
               </li>
