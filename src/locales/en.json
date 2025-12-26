@@ -1,0 +1,204 @@
+{
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How it works",
+    "security": "Security",
+    "faq": "FAQ"
+  },
+  "header": {
+    "download": "Download",
+    "joinWaitlist": "Join waitlist"
+  },
+  "hero": {
+    "title": "Manage your budget with intelligence",
+    "subtitle": "Budgetator is a personal budget management mobile app that helps you manage your finances with a structured and automated approach.",
+    "downloadApp": "Download the app",
+    "viewDemo": "View demo",
+    "badge1": "Real-time sync",
+    "badge2": "AI categorization",
+    "badge3": "50/30/20 method"
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "Everything you need to master your finances",
+    "budgetManagement": {
+      "title": "Monthly budget management",
+      "description": "Zero-based budget with 6 categories (Income, Fixed expenses, Variable expenses, Reserve fund, Savings/Investments, Debts), automatic calculations and duplication of previous month."
+    },
+    "rule502030": {
+      "title": "Customizable 50/30/20 rule",
+      "description": "Visualization of deviations from the 50/30/20 rule with personalized recommendations to optimize your budget."
+    },
+    "transactions": {
+      "title": "Transaction management",
+      "description": "Full CRUD with types (expenses/refunds/savings), automatic categorization by Gemini AI with confidence level and explanation, real-time synchronization via Firebase."
+    },
+    "dashboard": {
+      "title": "Dashboard & Analytics",
+      "description": "Interactive 50/30/20 chart, intuitive monthly navigation and key indicators to track your financial progress."
+    },
+    "coaching": {
+      "title": "AI Coaching",
+      "description": "Personalized advice, budget overrun alerts and optimization suggestions based on your spending habits."
+    },
+    "envelopes": {
+      "title": "Envelope system",
+      "description": "Organize your expenses by categories with the envelope system, a proven method to control your finances."
+    },
+    "duplication": {
+      "title": "Smart duplication",
+      "description": "Duplicate your previous month's budget with one click and adjust according to your current needs."
+    },
+    "multiDevice": {
+      "title": "Multi-device",
+      "description": "Access your budget from any device with automatic and secure synchronization."
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "Three simple steps to regain control of your finances",
+    "step1": {
+      "title": "Connect/Configure",
+      "description": "Create your account and set up your first monthly budget in minutes."
+    },
+    "step2": {
+      "title": "Add your transactions",
+      "description": "Record your expenses and income. Our AI automatically categorizes each transaction."
+    },
+    "step3": {
+      "title": "Track and optimize",
+      "description": "View your real-time analytics and follow recommendations from our AI coach."
+    }
+  },
+  "screenshots": {
+    "title": "Discover the interface",
+    "subtitle": "Intuitive screens for simplified budget management",
+    "screen1": {
+      "title": "Transactions view",
+      "description": "View all your transactions in one place. Add, edit and categorize your expenses and income easily. Gemini AI automatically analyzes each transaction and explains its categorization."
+    },
+    "screen2": {
+      "title": "Rules configuration",
+      "description": "Customize your 50/30/20 budget rule according to your needs. Adjust percentages for essential needs, wants and savings, and visualize your deviations in real time."
+    },
+    "screen3": {
+      "title": "AI Coach",
+      "description": "Receive personalized advice from your AI coach. Analyze your spending habits, get budget overrun alerts and optimization suggestions tailored to your situation."
+    }
+  },
+  "problemsSolved": {
+    "title": "Why Budgetator",
+    "subtitle": "The problems we solve",
+    "problem1": {
+      "title": "Losing track of your expenses",
+      "solution": "Real-time tracking of all your transactions with automatic categorization."
+    },
+    "problem2": {
+      "title": "Difficulty sticking to a budget",
+      "solution": "Envelope system and 50/30/20 rules to structure your finances effectively."
+    },
+    "problem3": {
+      "title": "Tedious manual categorization",
+      "solution": "Gemini AI that automatically categorizes your transactions with detailed explanations."
+    },
+    "problem4": {
+      "title": "Lack of visibility on evolution",
+      "solution": "Complete dashboard with charts and indicators to track your progress."
+    },
+    "problem5": {
+      "title": "No personalized advice",
+      "solution": "AI coaching that analyzes your habits and suggests tailored optimizations."
+    },
+    "problem6": {
+      "title": "Complex synchronization",
+      "solution": "Automatic and secure synchronization on all your devices via Firebase."
+    }
+  },
+  "security": {
+    "title": "Security & Privacy",
+    "subtitle": "Your data is protected",
+    "description": "Budgetator uses Firebase to synchronize your data securely. Your financial information is encrypted and stored safely. We never share your data with third parties and strictly respect your privacy."
+  },
+  "testimonials": {
+    "title": "What our users say",
+    "testimonial1": {
+      "name": "Marie D.",
+      "role": "Entrepreneur",
+      "text": "Budgetator has completely transformed my budget management. The AI that automatically categorizes my transactions saves me precious time!"
+    },
+    "testimonial2": {
+      "name": "Thomas L.",
+      "role": "Consultant",
+      "text": "Finally an app that allows me to really understand where my money goes. The dashboard is clear and the recommendations are relevant."
+    },
+    "testimonial3": {
+      "name": "Sophie M.",
+      "role": "Student",
+      "text": "The 50/30/20 method helps me structure my finances. The interface is intuitive and synchronization works perfectly."
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose the plan that suits you",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "period": "/month",
+      "features": [
+        "Unlimited monthly budget",
+        "6 expense categories",
+        "AI categorization (limited)",
+        "Basic dashboard",
+        "Multi-device synchronization"
+      ],
+      "cta": "Start for free"
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$9.99",
+      "period": "/month",
+      "features": [
+        "Everything from Free plan",
+        "Unlimited AI categorization",
+        "Advanced AI coaching",
+        "Detailed analytics",
+        "Data export",
+        "Priority support"
+      ],
+      "cta": "Start trial"
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": {
+      "question": "How does automatic AI categorization work?",
+      "answer": "Our AI uses Gemini to analyze your transaction descriptions and automatically categorize them. It also tells you its confidence level and explains why it chose this category."
+    },
+    "q2": {
+      "question": "Is my data synchronized in real time?",
+      "answer": "Yes, all your data is synchronized in real time via Firebase. As soon as you add a transaction on one device, it appears immediately on all your other devices."
+    },
+    "q3": {
+      "question": "Can I export my data?",
+      "answer": "Yes, with the Pro plan, you can export all your budget data and transactions in different formats (CSV, JSON) for external analysis."
+    },
+    "q4": {
+      "question": "How does the 50/30/20 rule work?",
+      "answer": "The 50/30/20 rule suggests dividing your income into 50% for essential needs, 30% for wants and 20% for savings. Budgetator allows you to customize these percentages and shows you your deviations."
+    },
+    "q5": {
+      "question": "Is my data secure?",
+      "answer": "Absolutely. We use Firebase with data encryption. Your financial information is never shared with third parties and is stored securely."
+    },
+    "q6": {
+      "question": "Can I use Budgetator on multiple devices?",
+      "answer": "Yes, Budgetator works on all your devices (smartphone, tablet, web) with automatic synchronization. Your data is always up to date, no matter which device you use."
+    }
+  },
+  "footer": {
+    "legal": "Legal notice",
+    "privacy": "Privacy",
+    "contact": "Contact"
+  }
+}
+
